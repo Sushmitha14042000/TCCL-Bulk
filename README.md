@@ -4,7 +4,7 @@ Set Environment:
  - also add pytest command
 
 Command to run:
- - ".\run_tests.bat" 
+ - ".\run_tests.bat"
 
 
 Current Run:
@@ -45,7 +45,7 @@ Step:
 visit GPMD {ENV} Dashboard
 visit GPMD {ENV} FormBuilder
 
-Feature File: 
+Feature File:
 ENV = Stage or Live
 visit GPMD Stage FormBuilder
 visit GPMD Stage Dashboard

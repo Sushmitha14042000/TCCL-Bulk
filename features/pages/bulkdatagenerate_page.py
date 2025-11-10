@@ -74,7 +74,7 @@ class BulkDataGenerator(BasePage):
             "Products": config_reader.get_tccl_sms_productname(context.env),
             "Gender(Male/Female/Others)*": "Male",
             "LCO Business Code*": config_reader.get_tccl_sms_lcoID(context.env),
-            "Billing Type(Prepaid/Postpaid)*": "Postpaid",
+            "Billing Type(Prepaid/Postpaid)*": "Prepaid",
             "Subscriber Type*(Residence/Commercial/Hotel/Hospital/Office/PublicPlace/Others)": "Residence",
             "Address Line 1*": "Salem",
             "Address Line 2*": "Salem",
